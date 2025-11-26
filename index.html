@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoL Timery</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="shortcut icon" href="img/ignite.jpg">
+</head>
+<body>
+    <header>
+        <img src="img/logo_alpha.png">
+        <h2><b>Upozornění, časy jsou podle defaultních cooldownů, <br> tzn. že se neberou v úvahu žádné Spell Hasty.</b></h2>
+        <button onclick="reset()">Reset všeho</button>
+    </header>
+
+    <section>
+        <div class="ikona">
+            <button onclick="clickFlash()"> <img src="img/flash.webp"></button>
+            <h2 id="timerFlash">300 s</h2>
+        </div>
+
+        <div class="ikona">
+            <button onclick="clickTp()"> <img src="img/teleport.png"></button>
+            <h2 id="timerTp">360 s</h2>
+        </div>
+
+        <div class="ikona">
+            <button onclick="clickHeal()"> <img src="img/heal.jfif"></button>
+            <h2 id="timerHeal">240 s</h2>
+        </div>
+
+        <div class="ikona">
+            <button onclick="clickGhost()"> <img src="img/ghost.jpg"></button>
+            <h2 id="timerGhost">240 s</h2>
+        </div>
+    </section>
+
+     <section>
+        <div class="ikona">
+            <button onclick="clickExhaust()"> <img src="img/exhaust.png"></button>
+            <h2 id="timerExhaust">210 s</h2>
+        </div>
+
+        <div class="ikona">
+            <button onclick="clickCleanse()"> <img src="img/cleanse.jpg"></button>
+            <h2 id="timerCleanse">210 s</h2>
+        </div>
+
+        <div class="ikona">
+            <button onclick="clickBarrier()"> <img src="img/bar.png"></button>
+            <h2 id="timerBarrier">180 s</h2>
+        </div>
+
+        <div class="ikona">
+            <button onclick="clickIgnite()"> <img src="img/ignite.jpg"></button>
+            <h2 id="timerIgnite">180 s</h2>
+        </div>
+    </section>
+
+    <section>
+        <div class="ikona">
+            <button onclick="clickSmite()"> <img src="img/smite.jpg"></button>
+            <h2 id="timerSmite">90 s</h2>
+    </section>
+
+        
+</body>
+</html>
